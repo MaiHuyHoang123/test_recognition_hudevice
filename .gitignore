@@ -1,0 +1,7 @@
+train*
+runs
+inference
+image_test
+image_hunonic_device
+video_test
+yolo11n.pt
